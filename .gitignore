@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# logs / temp
+*.log
+tmp/
+dist/
+
+# env / secrets (本来このリポジータには不要だが念のため)
+.env
+.env.*
